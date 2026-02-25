@@ -1,0 +1,2 @@
+commit_dialog_history_messages=<?xml version\="1.0" encoding\="UTF-8"?>\n<messages>\n<message>Fixed a couple of issues I saw with input validation</message>\n<message>Merge remote changes</message>\n<message>removed print statements to console for input validation</message>\n</messages>
+eclipse.preferences.version=1

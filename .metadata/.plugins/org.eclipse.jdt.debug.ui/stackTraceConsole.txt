@@ -1,0 +1,9 @@
+⏺ private static void displayInputState() {                                     
+          // Display the entire input line
+          System.out.println(inputLine);                                        
+          System.out.println(inputLine.substring(0,currentCharNdx) + "?");
+          System.out.println("The password size: " + inputLine.length() + "  |  
+  The currentCharNdx: " + currentCharNdx + "  |  The currentChar: \"" +         
+  currentChar + "\"");
+      }
+
